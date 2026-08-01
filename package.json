@@ -39,7 +39,7 @@
     "next": "^16.2.12",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "vinext": "0.0.50"
+    "vinext": "0.2.1"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.50.0",
