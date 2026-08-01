@@ -1,0 +1,34 @@
+name: Data correction
+description: Propose a sourced correction to an event, item, vehicle, or probability label.
+title: "[Data]: "
+labels: [data]
+body:
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction
+      description: Identify the event, item, or field and state the corrected value.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Prefer an official War Thunder news or Wiki page. Community odds need sample size and date.
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Evidence type
+      options:
+        - Official / confirmed
+        - Community estimate
+        - Manual modeling suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include sample size, collection date, or direct-versus-coupon details where relevant.

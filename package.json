@@ -1,0 +1,65 @@
+{
+  "name": "war-thunder-sl-crate-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web simulator for War Thunder Silver Lions seasonal crates",
+  "author": "OpFor473 / ozzyrb1997-pixel",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ozzyrb1997-pixel/war-thunder-sl-crate-simulator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ozzyrb1997-pixel/war-thunder-sl-crate-simulator/issues"
+  },
+  "homepage": "https://github.com/ozzyrb1997-pixel/war-thunder-sl-crate-simulator#readme",
+  "keywords": [
+    "war-thunder",
+    "silver-lions",
+    "monte-carlo",
+    "simulator",
+    "pwa"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build",
+    "start": "vinext start",
+    "check": "npm run lint && npm test",
+    "test": "npm run build && node --test tests/rendered-html.test.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "data:refresh:pools": "node --experimental-strip-types work/generate-official-pools.mjs",
+    "data:refresh:vehicles": "node --experimental-strip-types work/generate-vehicle-profiles.mjs",
+    "data:validate": "node --experimental-strip-types work/validate-data.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.2.12",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "vinext": "0.0.50"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.50.0",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "^19.2.8",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vite": "^8.2.0",
+    "wrangler": "^4.118.0"
+  },
+  "type": "module",
+  "overrides": {
+    "postcss": "8.5.25",
+    "sharp": "0.35.3"
+  }
+}

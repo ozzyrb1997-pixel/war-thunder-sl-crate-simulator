@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible simulator or interface problem.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve the simulator. Do not include account credentials or private audio files.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Select an event...
+        2. Change...
+        3. Click...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 130, Edge 130, Firefox 132...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: View mode
+      options:
+        - Simple
+        - Full
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or exported configuration
+      description: Attach screenshots or a sanitized JSON export when useful. Never attach personal audio.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I reproduced this after a hard refresh and confirmed it is not stale PWA cache.
+          required: true
+        - label: I removed credentials and private files from the report.
+          required: true
